@@ -23,7 +23,7 @@ This project is just one part of my Blender journey! For an overview of all my B
 ## 🔗 Quick Links
 
 - **Project Progress**: [Kanban Board](https://github.com/users/ux-fran/projects/65/views/2)
-- **Backlog**: [View Tasks](https://github.com/users/ux-fran/projects/65))
+- **Backlog**: [View Tasks](https://github.com/users/ux-fran/projects/65)
 - **Main Hub Wiki**: [Blender-Projects-Repo Wiki](https://github.com/ux-fran/blender-projects-repo/wiki)
 
 ---
